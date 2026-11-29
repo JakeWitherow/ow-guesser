@@ -998,6 +998,13 @@ const ROUNDS = [
     image: "images/Day 136.png",
     revealImage: "images/Day 136 Answer.png"
   },
+   {
+    day: 137, difficulty: "Masters",
+    team1: "Los Angeles Gladiators", team2: "San Francisco Shock",
+    year: 2021, tournament: ["Summer Showdown Qualifiers", "Stage 3"],
+    image: "images/Day 137.png",
+    revealImage: "images/Day 137 Answer.png"
+  }
 ];
 
 /* =========================================================================
