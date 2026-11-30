@@ -1004,6 +1004,13 @@ const ROUNDS = [
     year: 2021, tournament: ["Summer Showdown Qualifiers", "Stage 3"],
     image: "images/Day 137.png",
     revealImage: "images/Day 137 Answer.png"
+  },
+   {
+    day: 138, difficulty: "Champion",
+    team1: "Spacestation Gaming", team2: "Rad Esports",
+    year: 2025, tournament: "Stage 1",
+    image: "images/Day 138.png",
+    revealImage: "images/Day 138 Answer.png"
   }
 ];
 
