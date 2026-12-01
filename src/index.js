@@ -1011,6 +1011,13 @@ const ROUNDS = [
     year: 2025, tournament: "Stage 1",
     image: "images/Day 138.png",
     revealImage: "images/Day 138 Answer.png"
+  },
+   {
+    day: 139, difficulty: "Masters",
+    team1: "Team Vision", team2: "Al Qadsiah",
+    year: 2025, tournament: "Stage 3",
+    image: "images/Day 139.png",
+    revealImage: "images/Day 139 Answer.png"
   }
 ];
 
