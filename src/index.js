@@ -1039,6 +1039,13 @@ const ROUNDS = [
     year: 2026, tournament: "Pre-Season Bootcamp",
     image: "images/Day 142.png",
     revealImage: "images/Day 142 Answer.png"
+  },
+   {
+    day: 143, difficulty: "Grandmaster",
+    team1: "Guangzhou Charge", team2: "London Spitfire",
+    year: 2019, tournament: "Stage 4",
+    image: "images/Day 143.png",
+    revealImage: "images/Day 143 Answer.png"
   }
 ];
 
