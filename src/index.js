@@ -1046,6 +1046,13 @@ const ROUNDS = [
     year: 2019, tournament: "Stage 4",
     image: "images/Day 143.png",
     revealImage: "images/Day 143 Answer.png"
+  },
+   {
+    day: 144, difficulty: "Platinum",
+    team1: "Seoul Dynasty", team2: "Shanghai Dragons",
+    year: 2020, tournament: "May Melee",
+    image: "images/Day 144.png",
+    revealImage: "images/Day 144 Answer.png"
   }
 ];
 
