@@ -1053,6 +1053,13 @@ const ROUNDS = [
     year: 2020, tournament: "May Melee",
     image: "images/Day 144.png",
     revealImage: "images/Day 144 Answer.png"
+  },
+   {
+    day: 145, difficulty: "Masters",
+    team1: "Washington Justice", team2: "Boston Uprising",
+    year: 2020, tournament: ["Summer Showdown Qualifiers", "Season 3 Regular Season"],
+    image: "images/Day 145.png",
+    revealImage: "images/Day 145 Answer.png"
   }
 ];
 
