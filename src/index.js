@@ -1060,6 +1060,13 @@ const ROUNDS = [
     year: 2020, tournament: ["Summer Showdown Qualifiers", "Season 3 Regular Season"],
     image: "images/Day 145.png",
     revealImage: "images/Day 145 Answer.png"
+  },
+   {
+    day: 146, difficulty: "Diamond",
+    team1: "Washington Justice", team2: "Paris Eternal",
+    year: 2020, tournament: "Playoffs",
+    image: "images/Day 146.png",
+    revealImage: "images/Day 146 Answer.png"
   }
 ];
 
