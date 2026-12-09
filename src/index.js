@@ -1067,6 +1067,13 @@ const ROUNDS = [
     year: 2020, tournament: "Playoffs",
     image: "images/Day 146.png",
     revealImage: "images/Day 146 Answer.png"
+  },
+   {
+    day: 147, difficulty: "Diamond",
+    team1: "Shanghai Dragons", team2: "Dallas Fuel",
+    year: 2021, tournament: "June Joust",
+    image: "images/Day 147.png",
+    revealImage: "images/Day 147 Answer.png"
   }
 ];
 
