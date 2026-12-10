@@ -1074,6 +1074,13 @@ const ROUNDS = [
     year: 2021, tournament: "June Joust",
     image: "images/Day 147.png",
     revealImage: "images/Day 147 Answer.png"
+  },
+   {
+    day: 148, difficulty: "Diamond",
+    team1: "Florida Mayhem", team2: "Atlanta Reign",
+    year: 2022, tournament: ["Kickoff Clash Qualifiers", "Stage 1"],
+    image: "images/Day 148.png",
+    revealImage: "images/Day 148 Answer.png"
   }
 ];
 
