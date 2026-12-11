@@ -1081,6 +1081,13 @@ const ROUNDS = [
     year: 2022, tournament: ["Kickoff Clash Qualifiers", "Stage 1"],
     image: "images/Day 148.png",
     revealImage: "images/Day 148 Answer.png"
+  },
+   {
+    day: 149, difficulty: "Silver",
+    team1: "Spacestation Gaming", team2: "Team Peps",
+    year: 2026, tournament: ["World Finals", "Playoffs"],
+    image: "images/Day 149.png",
+    revealImage: "images/Day 149 Answer.png"
   }
 ];
 
