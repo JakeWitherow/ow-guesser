@@ -1088,6 +1088,13 @@ const ROUNDS = [
     year: 2026, tournament: ["World Finals", "Playoffs"],
     image: "images/Day 149.png",
     revealImage: "images/Day 149 Answer.png"
+  },
+   {
+    day: 150, difficulty: "Diamond",
+    team1: "Paris Eternal", team2: "Vancouver Titans",
+    year: 2019, tournament: "Stage 1",
+    image: "images/Day 150.png",
+    revealImage: "images/Day 150 Answer.png"
   }
 ];
 
