@@ -1095,6 +1095,13 @@ const ROUNDS = [
     year: 2019, tournament: "Stage 1",
     image: "images/Day 150.png",
     revealImage: "images/Day 150 Answer.png"
+  },
+   {
+    day: 151, difficulty: "Grandmaster",
+    team1: "San Francisco Shock", team2: "Boston Uprising",
+    year: 2022, tournament: ["Summer Showdown Qualifiers", "Stage 3"],
+    image: "images/Day 151.png",
+    revealImage: "images/Day 151 Answer.png"
   }
 ];
 
