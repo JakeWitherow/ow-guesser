@@ -1102,6 +1102,13 @@ const ROUNDS = [
     year: 2022, tournament: ["Summer Showdown Qualifiers", "Stage 3"],
     image: "images/Day 151.png",
     revealImage: "images/Day 151 Answer.png"
+  },
+   {
+    day: 152, difficulty: "Bronze",
+    team1: "Spacestation Gaming", team2: "Twisted Minds",
+    year: 2026, tournament: ["World Finals", "Playoffs"],
+    image: "images/Day 152.png",
+    revealImage: "images/Day 152 Answer.png"
   }
 ];
 
