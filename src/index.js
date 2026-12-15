@@ -1109,6 +1109,13 @@ const ROUNDS = [
     year: 2026, tournament: ["World Finals", "Playoffs"],
     image: "images/Day 152.png",
     revealImage: "images/Day 152 Answer.png"
+  },
+   {
+    day: 153, difficulty: "Platinum",
+    team1: "Russia", team2: "South Korea",
+    year: 2016, tournament: "Overwatch World Cup",
+    image: "images/Day 153.png",
+    revealImage: "images/Day 153 Answer.png"
   }
 ];
 
