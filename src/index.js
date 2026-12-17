@@ -1123,6 +1123,13 @@ const ROUNDS = [
     year: 2018, tournament: ["Stage 3 Title Matches", "Stage 3 Playoffs"],
     image: "images/Day 154.png",
     revealImage: "images/Day 154 Answer.png"
+  },
+   {
+    day: 155, difficulty: "Diamond",
+    team1: "Team Risk", team2: "Virtus.pro",
+    year: 2026, tournament: "Stage 3",
+    image: "images/Day 155.png",
+    revealImage: "images/Day 155 Answer.png"
   }
 ];
 
