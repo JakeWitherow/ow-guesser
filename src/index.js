@@ -1130,6 +1130,13 @@ const ROUNDS = [
     year: 2026, tournament: "Stage 3",
     image: "images/Day 155.png",
     revealImage: "images/Day 155 Answer.png"
+  },
+   {
+    day: 156, difficulty: "Diamond",
+    team1: "New York Excelsior", team2: "Los Angeles Valiant",
+    year: 2018, tournament: ["Stage 4 Title Matches", "Stage 4 Playoffs"],
+    image: "images/Day 156.png",
+    revealImage: "images/Day 156 Answer.png"
   }
 ];
 
