@@ -1137,6 +1137,13 @@ const ROUNDS = [
     year: 2018, tournament: ["Stage 4 Title Matches", "Stage 4 Playoffs"],
     image: "images/Day 156.png",
     revealImage: "images/Day 156 Answer.png"
+  },
+   {
+    day: 157, difficulty: "Bronze",
+    team1: "T1", team2: "ZETA DIVISION",
+    year: 2026, tournament: ["World Finals", "Playoffs"],
+    image: "images/Day 157.png",
+    revealImage: "images/Day 157 Answer.png"
   }
 ];
 
