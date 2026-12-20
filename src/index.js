@@ -1144,6 +1144,13 @@ const ROUNDS = [
     year: 2026, tournament: ["World Finals", "Playoffs"],
     image: "images/Day 157.png",
     revealImage: "images/Day 157 Answer.png"
+  },
+   {
+    day: 158, difficulty: "Grandmaster",
+    team1: "Seoul Dynasty", team2: "Shanghai Dragons",
+    year: 2022, tournament: ["Kickoff Clash Qualifiers", "Stage 1"],
+    image: "images/Day 158.png",
+    revealImage: "images/Day 158 Answer.png"
   }
 ];
 
