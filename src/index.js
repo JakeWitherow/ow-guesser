@@ -1151,7 +1151,14 @@ const ROUNDS = [
     year: 2022, tournament: ["Kickoff Clash Qualifiers", "Stage 1"],
     image: "images/Day 158.png",
     revealImage: "images/Day 158 Answer.png"
-  }
+  },
+   {
+    day: 159, difficulty: "Gold",
+    team1: "United States", team2: "South Korea",
+    year: 2016, tournament: "Overwatch World Cup",
+    image: "images/Day 159.png",
+    revealImage: "images/Day 159 Answer.png"
+  },
 ];
 
 /* =========================================================================
