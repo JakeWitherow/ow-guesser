@@ -1159,6 +1159,13 @@ const ROUNDS = [
     image: "images/Day 159.png",
     revealImage: "images/Day 159 Answer.png"
   },
+   {
+    day: 160, difficulty: "Platinum",
+    team1: "Shanghai Dragons", team2: "San Francisco Shock",
+    year: 2019, tournament: "Stage 3 Playoffs",
+    image: "images/Day 160.png",
+    revealImage: "images/Day 160 Answer.png"
+  }
 ];
 
 /* =========================================================================
