@@ -1165,6 +1165,13 @@ const ROUNDS = [
     year: 2019, tournament: "Stage 3 Playoffs",
     image: "images/Day 160.png",
     revealImage: "images/Day 160 Answer.png"
+  },
+   {
+    day: 161, difficulty: "Platinum",
+    team1: "Washington Justice", team2: "Philadelphia Fusion",
+    year: 2020, tournament: "Season 3 Regular Season",
+    image: "images/Day 161.png",
+    revealImage: "images/Day 161 Answer.png"
   }
 ];
 
