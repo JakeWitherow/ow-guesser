@@ -1172,6 +1172,20 @@ const ROUNDS = [
     year: 2020, tournament: "Season 3 Regular Season",
     image: "images/Day 161.png",
     revealImage: "images/Day 161 Answer.png"
+  },
+   {
+    day: 162, difficulty: "Diamond",
+    team1: "Los Angeles Gladiators", team2: "Vancouver Titans",
+    year: 2021, tournament: ["June Joust Qualifiers", "Stage 2"],
+    image: "images/Day 162.png",
+    revealImage: "images/Day 162 Answer.png"
+  },
+   {
+    day: 163, difficulty: "Masters",
+    team1: "New York Excelsior", team2: "San Francisco Shock",
+    year: 2022, tournament: ["Summer Showdown Qualifiers", "Stage 3"],
+    image: "images/Day 163.png",
+    revealImage: "images/Day 163 Answer.png"
   }
 ];
 
