@@ -1186,6 +1186,13 @@ const ROUNDS = [
     year: 2022, tournament: ["Summer Showdown Qualifiers", "Stage 3"],
     image: "images/Day 163.png",
     revealImage: "images/Day 163 Answer.png"
+  },
+   {
+    day: 164, difficulty: "Grandmaster",
+    team1: "Vegas Eternal", team2: "Boston Uprising",
+    year: 2023, tournament: ["Spring Stage Qualifiers", "Stage 1"],
+    image: "images/Day 164.png",
+    revealImage: "images/Day 164 Answer.png"
   }
 ];
 
