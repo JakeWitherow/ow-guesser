@@ -1207,6 +1207,13 @@ const ROUNDS = [
     year: 2023, tournament: ["Summer Stage Qualifiers", "Stage 3"],
     image: "images/Day 166.png",
     revealImage: "images/Day 166 Answer.png"
+  },
+   {
+    day: 167, difficulty: "Masters",
+    team1: "San Francisco Shock", team2: "Dallas Fuel",
+    year: 2020, tournament: "Season 3 Regular Season",
+    image: "images/Day 167.png",
+    revealImage: "images/Day 167 Answer.png"
   }
 ];
 
