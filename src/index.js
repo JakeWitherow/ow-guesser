@@ -6,7 +6,7 @@
  * only gets back correct/incorrect per field, and the real answer is only
  * revealed once a puzzle is actually finished. This closes the "read the
  * page source to see every future day's answer" issue, since there's
- * simply nothing answer-bearing in the client bundle to read anymore.
+ * simply nothing answer-bearing in the client bundle to read anymore
  *
  * Endpoints:
  *   GET  /api/puzzle?tz=<IANA tz>&day=<N optional>
